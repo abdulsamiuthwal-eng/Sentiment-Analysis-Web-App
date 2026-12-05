@@ -1,5 +1,7 @@
 # AuraSentiment — End-to-End Sentiment Analysis Web Application
 
+[![CI](https://github.com/abdulsamiuthwal-eng/Sentiment-Analysis-Web-App/actions/workflows/ci.yml/badge.svg)](https://github.com/abdulsamiuthwal-eng/Sentiment-Analysis-Web-App/actions/workflows/ci.yml)
+
 AuraSentiment is a premium, portfolio-grade Machine Learning based Sentiment Analysis application that classifies the sentiment of text (tweets, reviews, or general comments) into **Positive 😊**, **Neutral 😐**, or **Negative 😞** categories. 
 
 The project is developed as part of the **DEVFORGE AI/ML Internship**.
@@ -74,6 +76,12 @@ The project is developed as part of the **DEVFORGE AI/ML Internship**.
    ```
    The API will start running locally at: `http://127.0.0.1:8000`
 
+4. **Run Automated Tests:**
+   ```bash
+   pip install pytest httpx
+   python -m pytest -v
+   ```
+
 ---
 
 ## 🌐 API Documentation
@@ -120,7 +128,7 @@ FastAPI provides automatic interactive API documentations. You can view them at:
 The frontend is built using clean, vanilla **HTML5**, **CSS3**, and **Vanilla JavaScript** (no external framework build step required).
 
 1. **How to run the UI:**
-   Simply open [frontend/index.html](file:///d:/DEVFORGE_INTERNSHIP/Sentiment-Analysis/frontend/index.html) directly in any web browser.
+   Simply open [frontend/index.html](frontend/index.html) directly in any web browser.
    - Alternatively, you can serve the frontend folder using any local web server extension (e.g., Live Server in VS Code) or Python's HTTP server:
      ```bash
      python -m http.server 8080 --directory frontend
@@ -132,7 +140,7 @@ The frontend is built using clean, vanilla **HTML5**, **CSS3**, and **Vanilla Ja
 
 ---
 
-## 📸 Screenshots Placeholders
+## 📸 Live Application Screenshots
 
 ### 1. Splash Screen
 <img width="1918" height="968" alt="SPLASH_T1" src="https://github.com/user-attachments/assets/195746c2-77b7-4af1-9394-e6a35551655f" />
