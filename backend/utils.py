@@ -41,12 +41,12 @@ def clean_text(text):
     
     # Convert to lowercase
     text = text.lower()
+    # Remove URLs before stripping punctuation so protocol/domain delimiters remain intact
+    text = re.sub(r"https?://\S+|www\.\S+", "", text)
     # Remove punctuation
     text = text.translate(str.maketrans("", "", string.punctuation))
     # Remove numbers
     text = re.sub(r"\d+", "", text)
-    # Remove URLs
-    text = re.sub(r"http\S+|www\S+", "", text)
     # Remove non-ascii / special characters
     text = re.sub(r"[^\w\s]", "", text)
     # Trim and clean up whitespaces
